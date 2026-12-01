@@ -47,7 +47,7 @@ After activation:
 ```bash
 python check_progress.py
 python runtime_summary.py
-squeue -u dodat
+squeue -u "$USER"
 ```
 
 After all existing jobs have stopped, resume only unfinished loci with:

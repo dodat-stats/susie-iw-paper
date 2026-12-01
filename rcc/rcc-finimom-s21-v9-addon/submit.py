@@ -31,7 +31,7 @@ def main():
         stages=['report'] if a.report_only else ['setup','locus','report'];previous=None
         for stage in stages:
             cmd=['sbatch','--parsable','--nodes=1','--ntasks=1','--cpus-per-task=1',
-                 '--account='+e['account'],'--partition='+e['partition'],
+                 *( ['--account='+e['account']] if e['account'] else [] ),'--partition='+e['partition'],
                  '--mem='+('48G' if stage=='locus' else '8G'),
                  '--time='+(a.time if stage=='locus' else '02:00:00'),
                  '--chdir='+str(ROOT),'--job-name=finimom9-'+stage,

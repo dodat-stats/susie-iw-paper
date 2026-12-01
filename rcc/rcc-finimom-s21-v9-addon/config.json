@@ -25,7 +25,7 @@
     "bootstrap_seed": 20261106
   },
   "execution": {
-    "account": "pi-mstephens",
+    "account": null,
     "partition": "caslake",
     "cpus": 1,
     "mem": "48G",

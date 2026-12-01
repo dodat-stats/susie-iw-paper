@@ -46,7 +46,9 @@ def main():
             stages=(['locus'] if ids and not a.report_only else [])+['report']
             for stage in stages:
                 e=c['execution'][stage]
-                cmd=['sbatch','--parsable','--nodes=1','--ntasks=1',f"--account={a.account or c['execution']['account']}",f"--partition={a.partition or c['execution']['partition']}",f"--cpus-per-task={e['cpus']}",f"--mem={a.mem or e['mem']}",f"--time={a.time or e['time']}",f'--chdir={BASE}',f'--job-name=v9-{exp[:3]}-{stage}',f'--output={BASE}/logs/{exp}_{stage}_%A_%a.log',f'--error={BASE}/logs/{exp}_{stage}_%A_%a.log']
+                account = a.account or c['execution']['account']
+                account_args = ['--account='+account] if account else []
+                cmd=['sbatch','--parsable','--nodes=1','--ntasks=1',*account_args,f"--partition={a.partition or c['execution']['partition']}",f"--cpus-per-task={e['cpus']}",f"--mem={a.mem or e['mem']}",f"--time={a.time or e['time']}",f'--chdir={BASE}',f'--job-name=v9-{exp[:3]}-{stage}',f'--output={BASE}/logs/{exp}_{stage}_%A_%a.log',f'--error={BASE}/logs/{exp}_{stage}_%A_%a.log']
                 if stage=='locus':cmd+=['--array='+array_spec(ids)+f'%{min(a.concurrency,len(ids))}']
                 if dependency:cmd+=['--dependency=afterany:'+dependency]
                 cmd += [str(BASE/'job.sbatch'),exp,stage];print(shlex.join(cmd),flush=True)

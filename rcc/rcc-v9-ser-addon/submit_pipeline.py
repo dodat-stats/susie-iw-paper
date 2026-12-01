@@ -35,7 +35,7 @@ def commands(experiments,ids,concurrency,time_override=None,dependency=None):
     def base(stage):
         e=c['execution'][stage]
         return ['sbatch','--parsable','--nodes=1','--ntasks=1',
-                '--account='+c['execution']['account'],'--partition='+c['execution']['partition'],
+                *( ['--account='+c['execution']['account']] if c['execution']['account'] else [] ),'--partition='+c['execution']['partition'],
                 '--cpus-per-task='+str(e['cpus']),'--mem='+e['mem'],
                 '--time='+(time_override if stage=='locus' and time_override else e['time']),
                 '--chdir='+str(BASE)]

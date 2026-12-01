@@ -1,23 +1,23 @@
 {
   "susieRobust_commit": "70136c0c21485c105a350f27711be67df6d075d6",
   "archives": {
-    "susieR_0.16.6.tar.gz": "ab5bf4bca0b827e144d4988cd635e7b571f7bfc53d5c0c5554e346d950948421",
-    "susieRobust_0.0.0.9015.tar.gz": "debaf75710c4509956007bf161f3161832ef3256292fe7d0125fe575e52f7b34",
-    "CARMA_1.0_856f0fb.tar.gz": "e8608a5227a7b94ba623efb82972f9206bcf8fb3f0eee56f3fe02344ead2d461"
+    "susieR_0.16.6.tar.gz": "337937af1b3b7aa8aca0e3a67d10c3f5e3e0e1b027538c01d52869a86b749ef6",
+    "susieRobust_0.0.0.9015.tar.gz": "7bc93b7db358cd7e064fd3375b95573a89892ac8ef8495f3aacd0c59d8f3b17e",
+    "CARMA_1.0_856f0fb.tar.gz": "b78a30d0334c0295869f224b9888377495546d965b1629c128f9f968543ebd4a"
   },
   "susieR": {
     "version": "0.16.6",
     "repository": "https://github.com/stephenslab/susieR",
     "commit": "97feba561dda5402fb9d70fabc715cb49030101f",
-    "source_archive_sha256": "ab5bf4bca0b827e144d4988cd635e7b571f7bfc53d5c0c5554e346d950948421",
+    "source_archive_sha256": "337937af1b3b7aa8aca0e3a67d10c3f5e3e0e1b027538c01d52869a86b749ef6",
     "build_command": "R CMD build --no-build-vignettes --no-manual --no-resave-data <clean git archive>"
   },
-  "compiler_compatibility": "Source archives unchanged. During susieR installation only: PKG_CPPFLAGS += -include math.h, to load the GCC C++ math.h wrapper (including its using std::beta declaration) before the Rmath beta macro. Preloading cmath alone was insufficient on RCC. For GCC <9 dependency linking: PKG_LIBS += -lstdc++fs.",
+  "compiler_compatibility": "Release archives have normalized ownership and sanitized packaging metadata. During susieR installation only: PKG_CPPFLAGS += -include math.h, to load the GCC C++ math.h wrapper (including its using std::beta declaration) before the Rmath beta macro. Preloading cmath alone was insufficient on RCC. For GCC <9 dependency linking: PKG_LIBS += -lstdc++fs.",
   "susieRobust": {
     "version": "0.0.0.9015",
     "repository": "https://github.com/stephenslab/susieRobust",
     "commit": "70136c0c21485c105a350f27711be67df6d075d6",
-    "source_archive_sha256": "debaf75710c4509956007bf161f3161832ef3256292fe7d0125fe575e52f7b34",
+    "source_archive_sha256": "7bc93b7db358cd7e064fd3375b95573a89892ac8ef8495f3aacd0c59d8f3b17e",
     "build_command": "R CMD build --no-build-vignettes --no-manual --no-resave-data <clean git archive>",
     "verified_remote_branch": "main",
     "verified_on": "2026-11-11"

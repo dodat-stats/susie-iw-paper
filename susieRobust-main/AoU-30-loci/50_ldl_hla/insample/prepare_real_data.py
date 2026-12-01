@@ -268,7 +268,10 @@ def prepare(c, store):
         print('Reusing frozen phenotypes and nested reference lists', flush=True)
         return done
     from google.cloud import bigquery
-    cdr = (c.get('cdr_dataset') or os.environ.get('WORKSPACE_CDR') or 'wb-silky-artichoke-2408.C2025Q4R6').replace(':','.',1)
+    cdr = c.get('cdr_dataset') or os.environ.get('WORKSPACE_CDR')
+    if not cdr:
+        raise ValueError('Set WORKSPACE_CDR or configure cdr_dataset before preparing the cohort')
+    cdr = cdr.replace(':','.',1)
     if not re.fullmatch(r'[A-Za-z0-9_-]+\.[A-Za-z0-9_]+', cdr):
         raise ValueError('Invalid CDR dataset')
     bq = bigquery.Client(project=store.project)

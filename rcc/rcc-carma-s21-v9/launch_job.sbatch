@@ -1,6 +1,5 @@
 #!/bin/bash
 #SBATCH --job-name=carma9-launch
-#SBATCH --account=pi-mstephens
 #SBATCH --partition=caslake
 #SBATCH --nodes=1
 #SBATCH --ntasks=1

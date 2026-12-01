@@ -232,9 +232,9 @@
     "packages/RSparsePro_LD/LICENSE": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661",
     "packages/RSparsePro_LD/README.md": "a503f65ee37fae25194caf4102f4564576ed209460f1e5a8e8c86f96fdb9a1bb",
     "packages/RSparsePro_LD/rsparsepro_ld.py": "6480474383858f1033f788cac2e82adf288d4261456bf14df1fd5e30389e5ea8",
-    "packages/provenance.json": "71d0b7f8ed11f03ef9f3dc7a659a62485c3b033e2d3bf39b988803c5a560e32d",
-    "packages/susieR_0.16.6.tar.gz": "ab5bf4bca0b827e144d4988cd635e7b571f7bfc53d5c0c5554e346d950948421",
-    "packages/susieRobust_0.0.0.9015.tar.gz": "debaf75710c4509956007bf161f3161832ef3256292fe7d0125fe575e52f7b34",
+    "packages/provenance.json": "8e21f138a9c65d65bf9cb10bedcb0eb252e7445a2802ec7ca4bfd552f2f9c281",
+    "packages/susieR_0.16.6.tar.gz": "337937af1b3b7aa8aca0e3a67d10c3f5e3e0e1b027538c01d52869a86b749ef6",
+    "packages/susieRobust_0.0.0.9015.tar.gz": "7bc93b7db358cd7e064fd3375b95573a89892ac8ef8495f3aacd0c59d8f3b17e",
     ".environment/python.json": "1bd2d4d11d99cc6d9d23ea18cdac51a14738610156fc20d2c7f7fdb5976c8ac1",
     ".environment/r.json": "44b06db1009c4556359c4041f1323c48a737583868187e143984ca100ca1d96b"
   }
