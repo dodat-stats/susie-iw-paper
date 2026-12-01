@@ -1,0 +1,35 @@
+{
+  "schema": "finimom_s21_addon_v1",
+  "base_run_id": "carma_s21_v9_r20_1Mb_d5_L3_h005_pve01_reference_size",
+  "finimom_commit": "55e31b05fde29e43dcb930de4d4217698d2949dc",
+  "finimom_version": "0.3.1",
+  "finimom": {
+    "niter": 12500,
+    "burnin": 2500,
+    "maxsize": 10,
+    "cs_level": 0.95,
+    "clump": true,
+    "clump_r2": 0.9801,
+    "ala": false,
+    "check_ld_reference": true,
+    "check_ld_in_sample": false,
+    "standardize": false,
+    "purity": null,
+    "tau": "native sample-size calibration",
+    "u": "native defaults: 2 in-sample, 2.25 reference"
+  },
+  "reporting": {
+    "primary": "native credible sets; no additional purity filter",
+    "sensitivity": "drop whole native sets with minimum absolute LD below 0.5",
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 20261106
+  },
+  "execution": {
+    "account": "pi-mstephens",
+    "partition": "caslake",
+    "cpus": 1,
+    "mem": "48G",
+    "time": "24:00:00",
+    "concurrency": 20
+  }
+}

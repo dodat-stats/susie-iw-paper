@@ -1,0 +1,16 @@
+{
+  "max_attempts": 2,
+  "retry_delay_seconds": 30,
+  "heartbeat_seconds": 60,
+  "timeouts_seconds": {
+    "gwas": 21600,
+    "reference": 21600,
+    "ld": 43200,
+    "fit": 43200,
+    "report": 7200,
+    "preflight": 1800,
+    "export": 21600
+  },
+  "minimum_free_disk_gib": 25,
+  "max_consecutive_preparation_failures": 3
+}

@@ -1,0 +1,63 @@
+{
+  "susieRobust_commit": "70136c0c21485c105a350f27711be67df6d075d6",
+  "archives": {
+    "susieR_0.16.6.tar.gz": "ab5bf4bca0b827e144d4988cd635e7b571f7bfc53d5c0c5554e346d950948421",
+    "susieRobust_0.0.0.9015.tar.gz": "debaf75710c4509956007bf161f3161832ef3256292fe7d0125fe575e52f7b34",
+    "CARMA_1.0_856f0fb.tar.gz": "e8608a5227a7b94ba623efb82972f9206bcf8fb3f0eee56f3fe02344ead2d461"
+  },
+  "susieR": {
+    "version": "0.16.6",
+    "repository": "https://github.com/stephenslab/susieR",
+    "commit": "97feba561dda5402fb9d70fabc715cb49030101f",
+    "source_archive_sha256": "ab5bf4bca0b827e144d4988cd635e7b571f7bfc53d5c0c5554e346d950948421",
+    "build_command": "R CMD build --no-build-vignettes --no-manual --no-resave-data <clean git archive>"
+  },
+  "compiler_compatibility": "Source archives unchanged. During susieR installation only: PKG_CPPFLAGS += -include math.h, to load the GCC C++ math.h wrapper (including its using std::beta declaration) before the Rmath beta macro. Preloading cmath alone was insufficient on RCC. For GCC <9 dependency linking: PKG_LIBS += -lstdc++fs.",
+  "susieRobust": {
+    "version": "0.0.0.9015",
+    "repository": "https://github.com/stephenslab/susieRobust",
+    "commit": "70136c0c21485c105a350f27711be67df6d075d6",
+    "source_archive_sha256": "debaf75710c4509956007bf161f3161832ef3256292fe7d0125fe575e52f7b34",
+    "build_command": "R CMD build --no-build-vignettes --no-manual --no-resave-data <clean git archive>",
+    "verified_remote_branch": "main",
+    "verified_on": "2026-11-11"
+  },
+  "CARMA": {
+    "repository": "https://github.com/ZikunY/CARMA",
+    "commit_prefix": "856f0fb",
+    "statistical_source_modified": false,
+    "build_change": "Replace hard-coded Homebrew paths in src/Makevars with gsl-config; omit Windows Makevars on Linux.",
+    "source_hashes": {
+      "DESCRIPTION": "7109125b5876418ddb0b88a33797d0094f85e6983855807dc532b89d25c791ac",
+      "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "NAMESPACE": "42242afda55467b3f4e78f6b8c9510b04ffaa009f46a90ce05e3827d658336fe",
+      "R/.DS_Store": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+      "R/.Rapp.history": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "R/.Rhistory": "815f14655985ccd508a36e93f513fca994ded74ff5f17604d67a4fafb1721e3e",
+      "R/.Rhistory 3": "815f14655985ccd508a36e93f513fca994ded74ff5f17604d67a4fafb1721e3e",
+      "R/CARMA.R": "4f1751c85500ff1309c6c69d9c07abde585645820e46a9f784c941d4c1d61f04",
+      "R/Compute_ss.R": "25d0611104a8f5fb4dd2f756edd6c823f4c6c4cf96f57721b40c2f4baf557fa2",
+      "R/RcppExports.R": "65a50c127d20af9e62ea142184507d1d9dcd64827771ee04ede73b7c50436d7f",
+      "man/CARMA.Rd": "ac89f8b3fa9ca780191b08a6794e74c6098775b67d92401f49b636346f2890ee",
+      "man/Cauchy_fixed_sigma_marginal.Rd": "4fe5eb5323fe21f7cafdde6c2e1bc7f541ea66da4a74e9d57bee94f15d7cbb29",
+      "man/Cauchy_marginal.Rd": "486690726db81944a293e75e7e69c8eb4afc96667f30c1314535500317f71cf3",
+      "man/Normal_fixed_sigma_marginal.Rd": "19432fe060326d97c516254e98be8c44770310cd60662b4c1df255ecb2fe70e3",
+      "man/Normal_marginal.Rd": "0e28ef3304b49c8e0f64c0a88f456ec3119219bac0acc54d001a8726c498a514",
+      "man/compute_summary_statistics.Rd": "eded6aed4a4dd29942ec2602acd926d6b8b7ecc2999336a4f4246b0af099d740",
+      "man/hyper_g_fixed_sigma_marginal.Rd": "879a867c01b6e15df7ea5bb8e3918bd044a4a584d478a3a6aaad96a876b8afb0",
+      "man/hyper_g_marginal.Rd": "b0450a285e9bcdd7c33f07b3079aecb8a7f6c9d2412f186b2517a90ffa4efdb6",
+      "src/.DS_Store": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+      "src/RcppExports.cpp": "5f260841eafd68a41c70a2f0151a6b7204b8dfd308c1de06c9bd02bed11b6a7c",
+      "src/cauchy.cpp": "82012e0e0a57b0fac86dd448a2aa8bb080816f56ddbd6a7e9016e5d49173d251",
+      "src/cauchy_fixed_sigma.cpp": "08b4a146df7b5605caf3f1461644206f814c8f7db918f89164254349081a6ed1",
+      "src/hyper-g.cpp": "8142837308ae8f7b34c16e358f82c76b5df59100492075ba0b4d509c4b652322",
+      "src/hyper-g_fixed_sigma.cpp": "aa99d05278353c28470fb8a1ba6686d2a479535ef79a516b1bca7d4b7c51e8a4",
+      "src/inde_normal_fixed_sigma.cpp": "505d480fe2324be0fe2a2ffa102b1f48bf9928f071059e10a78c42abf22c17fc",
+      "src/normal.cpp": "7d1fb6f65836f9f5cec6d5d6fafbc31b0bb2566dd6488c32fa3cf84a34b248b7",
+      "src/normal_fixed_sigma.cpp": "a36aad8d04c3fde2a1ec79511eb75cf172133e14bb70f177d08873c0cb331e7a",
+      "src/outlier_cauchy_fixed_sigma.cpp": "92d26b3fb506b00881f6966c47eb9563805b5e8073eae2e3f88afd3eee8ef33b",
+      "src/outlier_inde_normal_fixed_sigma.cpp": "60cb5c12c84539de2cbfa73adfacae1d4f8c4df328ac5ef8fd690929fed7e9e7",
+      "src/outlier_normal_fixed_sigma.cpp": "186fa2c6a3409cf509e5b73c075ce708ddc506c081d0e00f2b0b74b4f941dd07"
+    }
+  }
+}

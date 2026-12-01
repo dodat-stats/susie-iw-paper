@@ -1,0 +1,13 @@
+{
+  "max_attempts": 2,
+  "retry_delay_seconds": 30,
+  "heartbeat_seconds": 60,
+  "minimum_free_disk_gib": 25,
+  "timeouts_seconds": {
+    "preflight": 1800,
+    "panel": 7200,
+    "fit": 43200,
+    "finish": 7200,
+    "report": 7200
+  }
+}

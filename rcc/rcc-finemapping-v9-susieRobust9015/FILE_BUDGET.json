@@ -1,0 +1,18 @@
+{
+  "loci": 60,
+  "task_archives": 1200,
+  "method_fits": 129600,
+  "max_concurrent_locus_jobs": 32,
+  "effective_max_concurrent_locus_jobs": 30,
+  "persistent_files": {
+    "task_pack_index_lock_triplets": 3600,
+    "small_locus_summaries_markers_locks": 840,
+    "one_log_per_locus_and_report": 62,
+    "report_allowance": 220,
+    "specification_and_submission_allowance": 30
+  },
+  "estimated_total_files": 4752,
+  "persistent_LD_matrix_files": 0,
+  "persistent_eigendecomposition_files": 0,
+  "notes": "Excludes installed software and repeated submission logs. Per-fit files exist only inside compact archive records or node-local scratch. In-sample is fitted once per dataset/method."
+}

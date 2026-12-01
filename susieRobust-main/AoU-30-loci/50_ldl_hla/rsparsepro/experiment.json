@@ -1,0 +1,31 @@
+{
+  "loci": [
+    "HLA_LDL"
+  ],
+  "many_replications": 10,
+  "apoe_replications": 0,
+  "reference_sizes": [
+    5000,
+    1500,
+    500
+  ],
+  "master_seed": 20261106,
+  "call_rate_min": 0.98,
+  "run_suffix": "_rsparsepro_hla64_v1",
+  "parameters": {
+    "K": 10,
+    "maxite": 100,
+    "eps": 1e-05,
+    "ubound": 100000,
+    "cthres": 0.95,
+    "minldthres": 0.7,
+    "maxldthres": 0.2,
+    "eincre": 1.5,
+    "varemax": 100.0,
+    "varemin": 0.001
+  },
+  "worker_timeout_seconds": 43200,
+  "retries": 2,
+  "heartbeat_seconds": 60,
+  "min_free_gib": 25
+}

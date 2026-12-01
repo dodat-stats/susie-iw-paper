@@ -1,0 +1,41 @@
+{
+  "source_bundle": "rcc-finemapping-v9-susieRobust9015",
+  "design": "v9 reference-size study-size sensitivity experiment",
+  "changed": {
+    "n_gwas": [
+      200000,
+      20000
+    ],
+    "n_individuals": [
+      205000,
+      25000
+    ],
+    "experiments": [
+      "reference_size"
+    ],
+    "h2": [
+      0.01
+    ],
+    "methods": [
+      "RSS",
+      "IW"
+    ],
+    "run_id": "v9_N20000_r10perlength_1_15_2Mb_d5_L1235_h01_RSS_IW_susieRobust9015"
+  },
+  "retained": {
+    "seed": 20261103,
+    "loci": 30,
+    "reference_sizes": [
+      5000,
+      2500,
+      1000,
+      500,
+      250
+    ],
+    "rss_max_iter": 100,
+    "iw_max_iter_per_start": 200,
+    "tol": 0.0001,
+    "package_archives": "unchanged v9 checksums"
+  },
+  "interpretation": "Fresh 20000-person study and disjoint 5000-person reference pool; same seed namespace does not imply the same LD or SNPs as N=200000. Not a downsample of v9."
+}

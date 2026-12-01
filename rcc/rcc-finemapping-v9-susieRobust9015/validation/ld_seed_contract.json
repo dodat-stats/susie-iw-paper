@@ -1,0 +1,10 @@
+{
+  "baseline": "rcc-finemapping-v8-susieRobust9015",
+  "baseline_config_sha256": "1318d0d8ef3248e04552be94dce9a0bb7d3a5278493f8fa233782c4da747357e",
+  "master_seed": 20261103,
+  "unchanged_demography_sha256": {
+    "reference_demography.py": "951c5ed30a9c4512b7227fdc99789ad4465b4edf27c4e282d0d635de399eb980",
+    "divergence_demography.py": "48701162a36002dbf38d3e4607cf56af756d925f5af5406c79e61332202253ad"
+  },
+  "scope": "Same ancestry/mutation/split seed namespaces and demography. SNP universes, associations and outputs are not claimed identical to v8."
+}

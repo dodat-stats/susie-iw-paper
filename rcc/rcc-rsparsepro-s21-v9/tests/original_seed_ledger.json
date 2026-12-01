@@ -1,0 +1,4502 @@
+[
+  {
+    "region": 1,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1993614235,
+    "noise_seed": 987694695
+  },
+  {
+    "region": 1,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1678929018,
+    "noise_seed": 837544797
+  },
+  {
+    "region": 1,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1885574666,
+    "noise_seed": 1705243214
+  },
+  {
+    "region": 1,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1012742355,
+    "noise_seed": 1963482735
+  },
+  {
+    "region": 1,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1604907036,
+    "noise_seed": 736999536
+  },
+  {
+    "region": 1,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1902829726,
+    "noise_seed": 732142585
+  },
+  {
+    "region": 1,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1242547434,
+    "noise_seed": 1013430551
+  },
+  {
+    "region": 1,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1326537266,
+    "noise_seed": 1500589585
+  },
+  {
+    "region": 1,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2005755571,
+    "noise_seed": 1502094552
+  },
+  {
+    "region": 1,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 867791301,
+    "noise_seed": 1462776793
+  },
+  {
+    "region": 1,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 915684307,
+    "noise_seed": 1960557882
+  },
+  {
+    "region": 1,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 445539701,
+    "noise_seed": 742910605
+  },
+  {
+    "region": 1,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 798476181,
+    "noise_seed": 1046186998
+  },
+  {
+    "region": 1,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 721912938,
+    "noise_seed": 899448755
+  },
+  {
+    "region": 1,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 201778400,
+    "noise_seed": 195060890
+  },
+  {
+    "region": 1,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 770619449,
+    "noise_seed": 979527061
+  },
+  {
+    "region": 1,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1073863560,
+    "noise_seed": 1715049298
+  },
+  {
+    "region": 1,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1946758118,
+    "noise_seed": 1207404915
+  },
+  {
+    "region": 1,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1061412198,
+    "noise_seed": 568892078
+  },
+  {
+    "region": 1,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1356052691,
+    "noise_seed": 907189293
+  },
+  {
+    "region": 1,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1505282982,
+    "noise_seed": 79889921
+  },
+  {
+    "region": 1,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1950253121,
+    "noise_seed": 109045613
+  },
+  {
+    "region": 1,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1483483070,
+    "noise_seed": 2115916322
+  },
+  {
+    "region": 1,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 274803628,
+    "noise_seed": 842447301
+  },
+  {
+    "region": 1,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2069075407,
+    "noise_seed": 681563349
+  },
+  {
+    "region": 2,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1444819157,
+    "noise_seed": 904009826
+  },
+  {
+    "region": 2,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2090479675,
+    "noise_seed": 244597039
+  },
+  {
+    "region": 2,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 681519873,
+    "noise_seed": 807163264
+  },
+  {
+    "region": 2,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1145006402,
+    "noise_seed": 1881825509
+  },
+  {
+    "region": 2,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 608172195,
+    "noise_seed": 948176702
+  },
+  {
+    "region": 2,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1628622857,
+    "noise_seed": 1605752540
+  },
+  {
+    "region": 2,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1628584173,
+    "noise_seed": 1145436688
+  },
+  {
+    "region": 2,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 597164264,
+    "noise_seed": 836941040
+  },
+  {
+    "region": 2,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 417633642,
+    "noise_seed": 721513077
+  },
+  {
+    "region": 2,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 102884181,
+    "noise_seed": 1968971936
+  },
+  {
+    "region": 2,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1191223002,
+    "noise_seed": 1442574851
+  },
+  {
+    "region": 2,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 358966391,
+    "noise_seed": 10448754
+  },
+  {
+    "region": 2,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1018646620,
+    "noise_seed": 2120647450
+  },
+  {
+    "region": 2,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 734360686,
+    "noise_seed": 70878186
+  },
+  {
+    "region": 2,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1203949264,
+    "noise_seed": 941943184
+  },
+  {
+    "region": 2,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 273731182,
+    "noise_seed": 555640925
+  },
+  {
+    "region": 2,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1764164469,
+    "noise_seed": 1357380089
+  },
+  {
+    "region": 2,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 107798317,
+    "noise_seed": 1692746763
+  },
+  {
+    "region": 2,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1059003170,
+    "noise_seed": 170334599
+  },
+  {
+    "region": 2,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 412219868,
+    "noise_seed": 1618685828
+  },
+  {
+    "region": 2,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1738088169,
+    "noise_seed": 1501937477
+  },
+  {
+    "region": 2,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1789544398,
+    "noise_seed": 2092595960
+  },
+  {
+    "region": 2,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1446939264,
+    "noise_seed": 60935703
+  },
+  {
+    "region": 2,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1756753623,
+    "noise_seed": 349236888
+  },
+  {
+    "region": 2,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 878769435,
+    "noise_seed": 1849654336
+  },
+  {
+    "region": 3,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 307006482,
+    "noise_seed": 1180367685
+  },
+  {
+    "region": 3,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1512676646,
+    "noise_seed": 1018577331
+  },
+  {
+    "region": 3,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1529029380,
+    "noise_seed": 944360546
+  },
+  {
+    "region": 3,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 444756495,
+    "noise_seed": 651213112
+  },
+  {
+    "region": 3,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1782713971,
+    "noise_seed": 1443764054
+  },
+  {
+    "region": 3,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 974164214,
+    "noise_seed": 1986539217
+  },
+  {
+    "region": 3,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 58682403,
+    "noise_seed": 1770440507
+  },
+  {
+    "region": 3,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1468013745,
+    "noise_seed": 1254669696
+  },
+  {
+    "region": 3,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1282955997,
+    "noise_seed": 800874770
+  },
+  {
+    "region": 3,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1868752785,
+    "noise_seed": 307317895
+  },
+  {
+    "region": 3,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 735492632,
+    "noise_seed": 1548982783
+  },
+  {
+    "region": 3,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 965081336,
+    "noise_seed": 2079686909
+  },
+  {
+    "region": 3,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1147786836,
+    "noise_seed": 1204560141
+  },
+  {
+    "region": 3,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 155587302,
+    "noise_seed": 1528020130
+  },
+  {
+    "region": 3,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1064800309,
+    "noise_seed": 565478999
+  },
+  {
+    "region": 3,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1696452757,
+    "noise_seed": 551403850
+  },
+  {
+    "region": 3,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 342530737,
+    "noise_seed": 1983535444
+  },
+  {
+    "region": 3,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 961720156,
+    "noise_seed": 468745286
+  },
+  {
+    "region": 3,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1899684365,
+    "noise_seed": 121812483
+  },
+  {
+    "region": 3,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1460460860,
+    "noise_seed": 802854964
+  },
+  {
+    "region": 3,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 603127858,
+    "noise_seed": 629802201
+  },
+  {
+    "region": 3,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1244283050,
+    "noise_seed": 94580603
+  },
+  {
+    "region": 3,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 473645896,
+    "noise_seed": 231461020
+  },
+  {
+    "region": 3,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 576842839,
+    "noise_seed": 764699247
+  },
+  {
+    "region": 3,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 79659152,
+    "noise_seed": 1954108001
+  },
+  {
+    "region": 4,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1875386636,
+    "noise_seed": 1374971505
+  },
+  {
+    "region": 4,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 827000622,
+    "noise_seed": 656904082
+  },
+  {
+    "region": 4,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 2002227850,
+    "noise_seed": 1830453271
+  },
+  {
+    "region": 4,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 430548290,
+    "noise_seed": 1547376457
+  },
+  {
+    "region": 4,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1192184667,
+    "noise_seed": 696327235
+  },
+  {
+    "region": 4,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1449239586,
+    "noise_seed": 1806401044
+  },
+  {
+    "region": 4,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1463232598,
+    "noise_seed": 573067409
+  },
+  {
+    "region": 4,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1661056949,
+    "noise_seed": 1799839374
+  },
+  {
+    "region": 4,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1132135947,
+    "noise_seed": 1313906570
+  },
+  {
+    "region": 4,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1842558006,
+    "noise_seed": 1603313198
+  },
+  {
+    "region": 4,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1173958570,
+    "noise_seed": 909943985
+  },
+  {
+    "region": 4,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 376938224,
+    "noise_seed": 1855420414
+  },
+  {
+    "region": 4,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1970148089,
+    "noise_seed": 1252772253
+  },
+  {
+    "region": 4,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1285104569,
+    "noise_seed": 1918648554
+  },
+  {
+    "region": 4,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1630793197,
+    "noise_seed": 1374256646
+  },
+  {
+    "region": 4,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1495685704,
+    "noise_seed": 1998949345
+  },
+  {
+    "region": 4,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1656374594,
+    "noise_seed": 1670019099
+  },
+  {
+    "region": 4,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 689237327,
+    "noise_seed": 732789617
+  },
+  {
+    "region": 4,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 68391135,
+    "noise_seed": 1679846428
+  },
+  {
+    "region": 4,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1784376059,
+    "noise_seed": 1291401506
+  },
+  {
+    "region": 4,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 776207621,
+    "noise_seed": 1107313713
+  },
+  {
+    "region": 4,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 253934736,
+    "noise_seed": 1610952406
+  },
+  {
+    "region": 4,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1413924303,
+    "noise_seed": 44313296
+  },
+  {
+    "region": 4,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 398344797,
+    "noise_seed": 1814672763
+  },
+  {
+    "region": 4,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 292909417,
+    "noise_seed": 1402530212
+  },
+  {
+    "region": 5,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 287903585,
+    "noise_seed": 1665300448
+  },
+  {
+    "region": 5,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1588484951,
+    "noise_seed": 1176759322
+  },
+  {
+    "region": 5,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 979351602,
+    "noise_seed": 1089227319
+  },
+  {
+    "region": 5,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1779484974,
+    "noise_seed": 1325034990
+  },
+  {
+    "region": 5,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1435450287,
+    "noise_seed": 1654455332
+  },
+  {
+    "region": 5,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1485914008,
+    "noise_seed": 354462336
+  },
+  {
+    "region": 5,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 774228731,
+    "noise_seed": 607956156
+  },
+  {
+    "region": 5,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 632474367,
+    "noise_seed": 2015630109
+  },
+  {
+    "region": 5,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2133837705,
+    "noise_seed": 1855184080
+  },
+  {
+    "region": 5,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 409604786,
+    "noise_seed": 674078952
+  },
+  {
+    "region": 5,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 129081681,
+    "noise_seed": 1661828149
+  },
+  {
+    "region": 5,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2106640957,
+    "noise_seed": 563576413
+  },
+  {
+    "region": 5,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 678982839,
+    "noise_seed": 2040911032
+  },
+  {
+    "region": 5,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1810538962,
+    "noise_seed": 1960857363
+  },
+  {
+    "region": 5,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 197369381,
+    "noise_seed": 235533093
+  },
+  {
+    "region": 5,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 906971135,
+    "noise_seed": 493795236
+  },
+  {
+    "region": 5,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 958457352,
+    "noise_seed": 1441795715
+  },
+  {
+    "region": 5,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1887731666,
+    "noise_seed": 541456362
+  },
+  {
+    "region": 5,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1661818013,
+    "noise_seed": 1560318071
+  },
+  {
+    "region": 5,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1704890250,
+    "noise_seed": 756472465
+  },
+  {
+    "region": 5,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 508674667,
+    "noise_seed": 2033740768
+  },
+  {
+    "region": 5,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 418340752,
+    "noise_seed": 1417258824
+  },
+  {
+    "region": 5,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 949200625,
+    "noise_seed": 469290251
+  },
+  {
+    "region": 5,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 147589203,
+    "noise_seed": 2012709527
+  },
+  {
+    "region": 5,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 81141285,
+    "noise_seed": 1306582155
+  },
+  {
+    "region": 6,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1526684143,
+    "noise_seed": 159074024
+  },
+  {
+    "region": 6,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1402306316,
+    "noise_seed": 1409923914
+  },
+  {
+    "region": 6,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 638660318,
+    "noise_seed": 500968184
+  },
+  {
+    "region": 6,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2104548940,
+    "noise_seed": 1093671312
+  },
+  {
+    "region": 6,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1477424340,
+    "noise_seed": 1443766901
+  },
+  {
+    "region": 6,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 777604392,
+    "noise_seed": 2088528198
+  },
+  {
+    "region": 6,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2031677392,
+    "noise_seed": 237398149
+  },
+  {
+    "region": 6,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 718440994,
+    "noise_seed": 422719410
+  },
+  {
+    "region": 6,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1565755455,
+    "noise_seed": 1200986849
+  },
+  {
+    "region": 6,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1917894050,
+    "noise_seed": 2016788473
+  },
+  {
+    "region": 6,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 592190491,
+    "noise_seed": 1060011185
+  },
+  {
+    "region": 6,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 812269680,
+    "noise_seed": 2059786237
+  },
+  {
+    "region": 6,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1816251583,
+    "noise_seed": 335241407
+  },
+  {
+    "region": 6,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 648995335,
+    "noise_seed": 1266886153
+  },
+  {
+    "region": 6,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 919908280,
+    "noise_seed": 1301478307
+  },
+  {
+    "region": 6,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1897717186,
+    "noise_seed": 1685676607
+  },
+  {
+    "region": 6,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1761657760,
+    "noise_seed": 425524634
+  },
+  {
+    "region": 6,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1600623595,
+    "noise_seed": 2019804297
+  },
+  {
+    "region": 6,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 986639877,
+    "noise_seed": 131105705
+  },
+  {
+    "region": 6,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 673968132,
+    "noise_seed": 1236816732
+  },
+  {
+    "region": 6,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1633107447,
+    "noise_seed": 1945399331
+  },
+  {
+    "region": 6,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1124244415,
+    "noise_seed": 1865899723
+  },
+  {
+    "region": 6,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 888309951,
+    "noise_seed": 1679242973
+  },
+  {
+    "region": 6,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 995361038,
+    "noise_seed": 1704978816
+  },
+  {
+    "region": 6,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1109490144,
+    "noise_seed": 1736501706
+  },
+  {
+    "region": 7,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 897099125,
+    "noise_seed": 266944763
+  },
+  {
+    "region": 7,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 431600314,
+    "noise_seed": 693677129
+  },
+  {
+    "region": 7,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1689276052,
+    "noise_seed": 1357220481
+  },
+  {
+    "region": 7,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1797213980,
+    "noise_seed": 1194515297
+  },
+  {
+    "region": 7,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 562733464,
+    "noise_seed": 1666756689
+  },
+  {
+    "region": 7,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1059026399,
+    "noise_seed": 102751206
+  },
+  {
+    "region": 7,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1563641994,
+    "noise_seed": 2037274838
+  },
+  {
+    "region": 7,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 891879939,
+    "noise_seed": 915132658
+  },
+  {
+    "region": 7,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 703462536,
+    "noise_seed": 1629202184
+  },
+  {
+    "region": 7,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1472455934,
+    "noise_seed": 730879326
+  },
+  {
+    "region": 7,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1358162902,
+    "noise_seed": 1775661646
+  },
+  {
+    "region": 7,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1807011975,
+    "noise_seed": 116709463
+  },
+  {
+    "region": 7,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 697796864,
+    "noise_seed": 1870045316
+  },
+  {
+    "region": 7,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1129882345,
+    "noise_seed": 1867065748
+  },
+  {
+    "region": 7,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 163254856,
+    "noise_seed": 1479627547
+  },
+  {
+    "region": 7,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1014244473,
+    "noise_seed": 927488571
+  },
+  {
+    "region": 7,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1830180655,
+    "noise_seed": 1335862030
+  },
+  {
+    "region": 7,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 374466916,
+    "noise_seed": 235703016
+  },
+  {
+    "region": 7,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 962116277,
+    "noise_seed": 178212800
+  },
+  {
+    "region": 7,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 203609338,
+    "noise_seed": 986894717
+  },
+  {
+    "region": 7,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 997791607,
+    "noise_seed": 236002267
+  },
+  {
+    "region": 7,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1640143437,
+    "noise_seed": 2068551198
+  },
+  {
+    "region": 7,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 23290438,
+    "noise_seed": 644121721
+  },
+  {
+    "region": 7,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 4573860,
+    "noise_seed": 1253259275
+  },
+  {
+    "region": 7,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 345100212,
+    "noise_seed": 963807949
+  },
+  {
+    "region": 8,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1627075623,
+    "noise_seed": 1974863463
+  },
+  {
+    "region": 8,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1669322732,
+    "noise_seed": 148536317
+  },
+  {
+    "region": 8,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1340860779,
+    "noise_seed": 486319842
+  },
+  {
+    "region": 8,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 978564134,
+    "noise_seed": 1185961565
+  },
+  {
+    "region": 8,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1115192513,
+    "noise_seed": 1043150914
+  },
+  {
+    "region": 8,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 736342975,
+    "noise_seed": 572846009
+  },
+  {
+    "region": 8,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1269558503,
+    "noise_seed": 1906088724
+  },
+  {
+    "region": 8,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 839786039,
+    "noise_seed": 1362144213
+  },
+  {
+    "region": 8,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 798921581,
+    "noise_seed": 786089852
+  },
+  {
+    "region": 8,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1522632055,
+    "noise_seed": 1577903251
+  },
+  {
+    "region": 8,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1344738805,
+    "noise_seed": 1551822165
+  },
+  {
+    "region": 8,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 209142416,
+    "noise_seed": 471580266
+  },
+  {
+    "region": 8,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 6746582,
+    "noise_seed": 289516552
+  },
+  {
+    "region": 8,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1462342882,
+    "noise_seed": 684328549
+  },
+  {
+    "region": 8,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 177717800,
+    "noise_seed": 1707245804
+  },
+  {
+    "region": 8,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1736442001,
+    "noise_seed": 990081649
+  },
+  {
+    "region": 8,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1145382566,
+    "noise_seed": 819255959
+  },
+  {
+    "region": 8,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1432133526,
+    "noise_seed": 1043269725
+  },
+  {
+    "region": 8,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1320859529,
+    "noise_seed": 890121899
+  },
+  {
+    "region": 8,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1850026084,
+    "noise_seed": 1121152388
+  },
+  {
+    "region": 8,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1484219688,
+    "noise_seed": 1969113131
+  },
+  {
+    "region": 8,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2028995414,
+    "noise_seed": 333785017
+  },
+  {
+    "region": 8,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 104940036,
+    "noise_seed": 1660953760
+  },
+  {
+    "region": 8,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1621192226,
+    "noise_seed": 708896106
+  },
+  {
+    "region": 8,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1137722543,
+    "noise_seed": 880415767
+  },
+  {
+    "region": 9,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 746005770,
+    "noise_seed": 1721981264
+  },
+  {
+    "region": 9,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 51528335,
+    "noise_seed": 190419205
+  },
+  {
+    "region": 9,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 490109130,
+    "noise_seed": 24491945
+  },
+  {
+    "region": 9,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1821688752,
+    "noise_seed": 1389904538
+  },
+  {
+    "region": 9,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1003732295,
+    "noise_seed": 788667708
+  },
+  {
+    "region": 9,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 246608363,
+    "noise_seed": 1754887939
+  },
+  {
+    "region": 9,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1776072400,
+    "noise_seed": 1839045577
+  },
+  {
+    "region": 9,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 432879648,
+    "noise_seed": 99760769
+  },
+  {
+    "region": 9,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 882907416,
+    "noise_seed": 1594473779
+  },
+  {
+    "region": 9,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 838605457,
+    "noise_seed": 1609544775
+  },
+  {
+    "region": 9,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1897765780,
+    "noise_seed": 1209218024
+  },
+  {
+    "region": 9,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1448373898,
+    "noise_seed": 516076542
+  },
+  {
+    "region": 9,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 146401435,
+    "noise_seed": 1812639587
+  },
+  {
+    "region": 9,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1439995001,
+    "noise_seed": 1044145366
+  },
+  {
+    "region": 9,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1513759087,
+    "noise_seed": 536750611
+  },
+  {
+    "region": 9,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1203916771,
+    "noise_seed": 502109414
+  },
+  {
+    "region": 9,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1131599412,
+    "noise_seed": 2029881352
+  },
+  {
+    "region": 9,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1579862928,
+    "noise_seed": 663661702
+  },
+  {
+    "region": 9,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 618832888,
+    "noise_seed": 41071277
+  },
+  {
+    "region": 9,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1419684587,
+    "noise_seed": 1151073973
+  },
+  {
+    "region": 9,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1649667815,
+    "noise_seed": 1503327506
+  },
+  {
+    "region": 9,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 175039716,
+    "noise_seed": 1426640897
+  },
+  {
+    "region": 9,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 714495435,
+    "noise_seed": 203006515
+  },
+  {
+    "region": 9,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1433810996,
+    "noise_seed": 978346809
+  },
+  {
+    "region": 9,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1681657427,
+    "noise_seed": 862961755
+  },
+  {
+    "region": 10,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 474117493,
+    "noise_seed": 1555948969
+  },
+  {
+    "region": 10,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1302462638,
+    "noise_seed": 2056939066
+  },
+  {
+    "region": 10,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1427863854,
+    "noise_seed": 202043440
+  },
+  {
+    "region": 10,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1318914560,
+    "noise_seed": 1450474087
+  },
+  {
+    "region": 10,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 856918216,
+    "noise_seed": 1932887794
+  },
+  {
+    "region": 10,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 14936017,
+    "noise_seed": 1913334866
+  },
+  {
+    "region": 10,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 947833557,
+    "noise_seed": 1059542531
+  },
+  {
+    "region": 10,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 409605706,
+    "noise_seed": 1317571290
+  },
+  {
+    "region": 10,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 76094590,
+    "noise_seed": 705378263
+  },
+  {
+    "region": 10,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 842901366,
+    "noise_seed": 1384665509
+  },
+  {
+    "region": 10,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 223066251,
+    "noise_seed": 2123008083
+  },
+  {
+    "region": 10,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 228384246,
+    "noise_seed": 2123648982
+  },
+  {
+    "region": 10,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 681754049,
+    "noise_seed": 1687997386
+  },
+  {
+    "region": 10,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 123184366,
+    "noise_seed": 1468243238
+  },
+  {
+    "region": 10,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2091838483,
+    "noise_seed": 1065446825
+  },
+  {
+    "region": 10,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 2130691355,
+    "noise_seed": 1607497025
+  },
+  {
+    "region": 10,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1157706558,
+    "noise_seed": 361118604
+  },
+  {
+    "region": 10,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1198848979,
+    "noise_seed": 1177138970
+  },
+  {
+    "region": 10,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 687799957,
+    "noise_seed": 471532841
+  },
+  {
+    "region": 10,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1460435896,
+    "noise_seed": 1364455681
+  },
+  {
+    "region": 10,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 612299787,
+    "noise_seed": 899642109
+  },
+  {
+    "region": 10,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1701336873,
+    "noise_seed": 632986658
+  },
+  {
+    "region": 10,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1441600790,
+    "noise_seed": 242492597
+  },
+  {
+    "region": 10,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1893162464,
+    "noise_seed": 856734060
+  },
+  {
+    "region": 10,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 58033323,
+    "noise_seed": 1518120003
+  },
+  {
+    "region": 11,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 483271693,
+    "noise_seed": 1694752215
+  },
+  {
+    "region": 11,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 57053670,
+    "noise_seed": 525019561
+  },
+  {
+    "region": 11,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 824761967,
+    "noise_seed": 553855246
+  },
+  {
+    "region": 11,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1198803231,
+    "noise_seed": 382054881
+  },
+  {
+    "region": 11,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1499803982,
+    "noise_seed": 1152261762
+  },
+  {
+    "region": 11,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 367807902,
+    "noise_seed": 1430214935
+  },
+  {
+    "region": 11,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1046547305,
+    "noise_seed": 793426327
+  },
+  {
+    "region": 11,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 581892734,
+    "noise_seed": 162362352
+  },
+  {
+    "region": 11,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 954620990,
+    "noise_seed": 1983466982
+  },
+  {
+    "region": 11,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2067946371,
+    "noise_seed": 1092980374
+  },
+  {
+    "region": 11,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 862127596,
+    "noise_seed": 2083643961
+  },
+  {
+    "region": 11,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 46285363,
+    "noise_seed": 1424037367
+  },
+  {
+    "region": 11,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1967595992,
+    "noise_seed": 940253066
+  },
+  {
+    "region": 11,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1275597373,
+    "noise_seed": 758104302
+  },
+  {
+    "region": 11,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1645947007,
+    "noise_seed": 1494395681
+  },
+  {
+    "region": 11,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1464956513,
+    "noise_seed": 310272174
+  },
+  {
+    "region": 11,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1248336266,
+    "noise_seed": 381738638
+  },
+  {
+    "region": 11,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1979976541,
+    "noise_seed": 534569375
+  },
+  {
+    "region": 11,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 290894905,
+    "noise_seed": 977659217
+  },
+  {
+    "region": 11,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1323670216,
+    "noise_seed": 502017410
+  },
+  {
+    "region": 11,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1391026069,
+    "noise_seed": 1130539011
+  },
+  {
+    "region": 11,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1195303460,
+    "noise_seed": 686742641
+  },
+  {
+    "region": 11,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 968900341,
+    "noise_seed": 1158199907
+  },
+  {
+    "region": 11,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1753858596,
+    "noise_seed": 270755694
+  },
+  {
+    "region": 11,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 853089030,
+    "noise_seed": 393099700
+  },
+  {
+    "region": 12,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1145940314,
+    "noise_seed": 564581399
+  },
+  {
+    "region": 12,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 602800406,
+    "noise_seed": 724714665
+  },
+  {
+    "region": 12,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1060701719,
+    "noise_seed": 935671213
+  },
+  {
+    "region": 12,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 821896526,
+    "noise_seed": 672206910
+  },
+  {
+    "region": 12,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 339560872,
+    "noise_seed": 1772515279
+  },
+  {
+    "region": 12,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 637372966,
+    "noise_seed": 1191322388
+  },
+  {
+    "region": 12,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 345888573,
+    "noise_seed": 1804478277
+  },
+  {
+    "region": 12,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 34533970,
+    "noise_seed": 80343520
+  },
+  {
+    "region": 12,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2043240218,
+    "noise_seed": 133411998
+  },
+  {
+    "region": 12,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1761964749,
+    "noise_seed": 1921637026
+  },
+  {
+    "region": 12,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 473496736,
+    "noise_seed": 758479479
+  },
+  {
+    "region": 12,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1025318088,
+    "noise_seed": 1929435186
+  },
+  {
+    "region": 12,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 8998856,
+    "noise_seed": 231702434
+  },
+  {
+    "region": 12,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 462785785,
+    "noise_seed": 996512902
+  },
+  {
+    "region": 12,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 294440134,
+    "noise_seed": 305269335
+  },
+  {
+    "region": 12,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1847235879,
+    "noise_seed": 2124335939
+  },
+  {
+    "region": 12,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 520788787,
+    "noise_seed": 207507037
+  },
+  {
+    "region": 12,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 2045229561,
+    "noise_seed": 457707441
+  },
+  {
+    "region": 12,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1390779530,
+    "noise_seed": 1201722739
+  },
+  {
+    "region": 12,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 173881324,
+    "noise_seed": 116219920
+  },
+  {
+    "region": 12,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1122071465,
+    "noise_seed": 349868247
+  },
+  {
+    "region": 12,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 394118541,
+    "noise_seed": 946978858
+  },
+  {
+    "region": 12,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 123314894,
+    "noise_seed": 731070706
+  },
+  {
+    "region": 12,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 745974014,
+    "noise_seed": 2130696070
+  },
+  {
+    "region": 12,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2079355358,
+    "noise_seed": 1502881982
+  },
+  {
+    "region": 13,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1315416488,
+    "noise_seed": 2121108721
+  },
+  {
+    "region": 13,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2140871664,
+    "noise_seed": 83288647
+  },
+  {
+    "region": 13,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 2128937703,
+    "noise_seed": 875999666
+  },
+  {
+    "region": 13,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 204008352,
+    "noise_seed": 1663764147
+  },
+  {
+    "region": 13,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1166987149,
+    "noise_seed": 1539118318
+  },
+  {
+    "region": 13,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 2123343036,
+    "noise_seed": 1651990738
+  },
+  {
+    "region": 13,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 254451408,
+    "noise_seed": 1937056400
+  },
+  {
+    "region": 13,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1044745042,
+    "noise_seed": 1614784888
+  },
+  {
+    "region": 13,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 552959874,
+    "noise_seed": 170273292
+  },
+  {
+    "region": 13,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 783073643,
+    "noise_seed": 1931633091
+  },
+  {
+    "region": 13,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1171660427,
+    "noise_seed": 1519630693
+  },
+  {
+    "region": 13,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 848823656,
+    "noise_seed": 693804379
+  },
+  {
+    "region": 13,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1733711643,
+    "noise_seed": 233545711
+  },
+  {
+    "region": 13,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 133004508,
+    "noise_seed": 1661303437
+  },
+  {
+    "region": 13,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2129034066,
+    "noise_seed": 1164823824
+  },
+  {
+    "region": 13,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 847574238,
+    "noise_seed": 1596100644
+  },
+  {
+    "region": 13,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2037203562,
+    "noise_seed": 2108265989
+  },
+  {
+    "region": 13,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 432764758,
+    "noise_seed": 1923368970
+  },
+  {
+    "region": 13,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1802478455,
+    "noise_seed": 1123198163
+  },
+  {
+    "region": 13,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 999897300,
+    "noise_seed": 2030974592
+  },
+  {
+    "region": 13,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1793544004,
+    "noise_seed": 560344487
+  },
+  {
+    "region": 13,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1647614867,
+    "noise_seed": 89064268
+  },
+  {
+    "region": 13,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 906108766,
+    "noise_seed": 1311313318
+  },
+  {
+    "region": 13,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1818347086,
+    "noise_seed": 5114964
+  },
+  {
+    "region": 13,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1036368530,
+    "noise_seed": 1322945803
+  },
+  {
+    "region": 14,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 926608089,
+    "noise_seed": 1540273581
+  },
+  {
+    "region": 14,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2025481386,
+    "noise_seed": 905836106
+  },
+  {
+    "region": 14,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 84725098,
+    "noise_seed": 514208201
+  },
+  {
+    "region": 14,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1652855783,
+    "noise_seed": 1344426909
+  },
+  {
+    "region": 14,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2109331329,
+    "noise_seed": 75992027
+  },
+  {
+    "region": 14,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 2114386022,
+    "noise_seed": 2138342644
+  },
+  {
+    "region": 14,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 223330995,
+    "noise_seed": 60187557
+  },
+  {
+    "region": 14,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1819035382,
+    "noise_seed": 757480082
+  },
+  {
+    "region": 14,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1012521761,
+    "noise_seed": 1287870143
+  },
+  {
+    "region": 14,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2066095840,
+    "noise_seed": 1384662673
+  },
+  {
+    "region": 14,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 151115187,
+    "noise_seed": 321753752
+  },
+  {
+    "region": 14,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 862371080,
+    "noise_seed": 1503061577
+  },
+  {
+    "region": 14,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 599629395,
+    "noise_seed": 417167928
+  },
+  {
+    "region": 14,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1818179972,
+    "noise_seed": 952014549
+  },
+  {
+    "region": 14,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1379118428,
+    "noise_seed": 308971543
+  },
+  {
+    "region": 14,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1620084182,
+    "noise_seed": 1161149147
+  },
+  {
+    "region": 14,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2118247215,
+    "noise_seed": 1043201321
+  },
+  {
+    "region": 14,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 467583209,
+    "noise_seed": 590887505
+  },
+  {
+    "region": 14,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1390540741,
+    "noise_seed": 1944816079
+  },
+  {
+    "region": 14,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1560065729,
+    "noise_seed": 1930376263
+  },
+  {
+    "region": 14,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1120584625,
+    "noise_seed": 168229923
+  },
+  {
+    "region": 14,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1934102478,
+    "noise_seed": 505963525
+  },
+  {
+    "region": 14,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 67433739,
+    "noise_seed": 2133841437
+  },
+  {
+    "region": 14,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1092606789,
+    "noise_seed": 457037211
+  },
+  {
+    "region": 14,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 865856350,
+    "noise_seed": 2139562159
+  },
+  {
+    "region": 15,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1856516445,
+    "noise_seed": 1119998069
+  },
+  {
+    "region": 15,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 689308686,
+    "noise_seed": 1837328711
+  },
+  {
+    "region": 15,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1401645820,
+    "noise_seed": 1272689841
+  },
+  {
+    "region": 15,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1124295871,
+    "noise_seed": 1857598484
+  },
+  {
+    "region": 15,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 51877563,
+    "noise_seed": 1611177022
+  },
+  {
+    "region": 15,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1796574538,
+    "noise_seed": 1129049358
+  },
+  {
+    "region": 15,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1329157259,
+    "noise_seed": 1208434788
+  },
+  {
+    "region": 15,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 549571674,
+    "noise_seed": 1991694530
+  },
+  {
+    "region": 15,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 75384697,
+    "noise_seed": 1092486454
+  },
+  {
+    "region": 15,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 567555921,
+    "noise_seed": 1246827388
+  },
+  {
+    "region": 15,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1913603391,
+    "noise_seed": 1724808412
+  },
+  {
+    "region": 15,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1871840702,
+    "noise_seed": 2006580286
+  },
+  {
+    "region": 15,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 2099029130,
+    "noise_seed": 412083152
+  },
+  {
+    "region": 15,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1517662550,
+    "noise_seed": 379413128
+  },
+  {
+    "region": 15,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1754128756,
+    "noise_seed": 1445434352
+  },
+  {
+    "region": 15,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1037698522,
+    "noise_seed": 1165522640
+  },
+  {
+    "region": 15,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1914756083,
+    "noise_seed": 669344658
+  },
+  {
+    "region": 15,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 909232024,
+    "noise_seed": 2113766947
+  },
+  {
+    "region": 15,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1604697122,
+    "noise_seed": 1466448049
+  },
+  {
+    "region": 15,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1580193399,
+    "noise_seed": 1704510477
+  },
+  {
+    "region": 15,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1688576125,
+    "noise_seed": 650612069
+  },
+  {
+    "region": 15,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1569690189,
+    "noise_seed": 113129215
+  },
+  {
+    "region": 15,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 842791762,
+    "noise_seed": 1000250511
+  },
+  {
+    "region": 15,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 138493635,
+    "noise_seed": 1261735013
+  },
+  {
+    "region": 15,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 435102393,
+    "noise_seed": 1916351540
+  },
+  {
+    "region": 16,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 745356511,
+    "noise_seed": 157744706
+  },
+  {
+    "region": 16,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1533324721,
+    "noise_seed": 1053611059
+  },
+  {
+    "region": 16,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 614337818,
+    "noise_seed": 658149234
+  },
+  {
+    "region": 16,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 796076479,
+    "noise_seed": 408795034
+  },
+  {
+    "region": 16,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 644954550,
+    "noise_seed": 438800003
+  },
+  {
+    "region": 16,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1099498154,
+    "noise_seed": 2141639101
+  },
+  {
+    "region": 16,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 820296216,
+    "noise_seed": 1234631333
+  },
+  {
+    "region": 16,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1115779922,
+    "noise_seed": 916882465
+  },
+  {
+    "region": 16,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 542823260,
+    "noise_seed": 1783189494
+  },
+  {
+    "region": 16,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1371077674,
+    "noise_seed": 400337818
+  },
+  {
+    "region": 16,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 344498159,
+    "noise_seed": 404078534
+  },
+  {
+    "region": 16,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2063005660,
+    "noise_seed": 1285091598
+  },
+  {
+    "region": 16,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1733462078,
+    "noise_seed": 567764118
+  },
+  {
+    "region": 16,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1005455705,
+    "noise_seed": 475240832
+  },
+  {
+    "region": 16,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 701689370,
+    "noise_seed": 1193167480
+  },
+  {
+    "region": 16,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 677677312,
+    "noise_seed": 857787611
+  },
+  {
+    "region": 16,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1737643412,
+    "noise_seed": 1023090094
+  },
+  {
+    "region": 16,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1005798198,
+    "noise_seed": 1028927516
+  },
+  {
+    "region": 16,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1300038982,
+    "noise_seed": 1609340099
+  },
+  {
+    "region": 16,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 122204803,
+    "noise_seed": 973697718
+  },
+  {
+    "region": 16,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1540691923,
+    "noise_seed": 1704085297
+  },
+  {
+    "region": 16,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1377067154,
+    "noise_seed": 1508982608
+  },
+  {
+    "region": 16,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1846180632,
+    "noise_seed": 1955775919
+  },
+  {
+    "region": 16,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 299485558,
+    "noise_seed": 1823549382
+  },
+  {
+    "region": 16,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 138628764,
+    "noise_seed": 656960209
+  },
+  {
+    "region": 17,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1344766790,
+    "noise_seed": 1316827623
+  },
+  {
+    "region": 17,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 635028127,
+    "noise_seed": 653520621
+  },
+  {
+    "region": 17,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 354479355,
+    "noise_seed": 580422518
+  },
+  {
+    "region": 17,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 304830981,
+    "noise_seed": 1207030712
+  },
+  {
+    "region": 17,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1033512655,
+    "noise_seed": 1218547292
+  },
+  {
+    "region": 17,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1977330763,
+    "noise_seed": 236269616
+  },
+  {
+    "region": 17,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 828248802,
+    "noise_seed": 86727495
+  },
+  {
+    "region": 17,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1011937145,
+    "noise_seed": 778054483
+  },
+  {
+    "region": 17,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 439388649,
+    "noise_seed": 1049752741
+  },
+  {
+    "region": 17,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2045789377,
+    "noise_seed": 1629732461
+  },
+  {
+    "region": 17,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1717363941,
+    "noise_seed": 620072534
+  },
+  {
+    "region": 17,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1929853306,
+    "noise_seed": 757107040
+  },
+  {
+    "region": 17,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1825864939,
+    "noise_seed": 401078482
+  },
+  {
+    "region": 17,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 988923652,
+    "noise_seed": 781918831
+  },
+  {
+    "region": 17,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1046839719,
+    "noise_seed": 1788683036
+  },
+  {
+    "region": 17,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 956769132,
+    "noise_seed": 82248095
+  },
+  {
+    "region": 17,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2085638422,
+    "noise_seed": 498976808
+  },
+  {
+    "region": 17,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 80755438,
+    "noise_seed": 946922496
+  },
+  {
+    "region": 17,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 570458023,
+    "noise_seed": 340150584
+  },
+  {
+    "region": 17,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 310435028,
+    "noise_seed": 1682850988
+  },
+  {
+    "region": 17,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1274033501,
+    "noise_seed": 940894589
+  },
+  {
+    "region": 17,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1453873036,
+    "noise_seed": 1291334690
+  },
+  {
+    "region": 17,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 987393210,
+    "noise_seed": 1956793646
+  },
+  {
+    "region": 17,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1598929258,
+    "noise_seed": 1134480948
+  },
+  {
+    "region": 17,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 186725176,
+    "noise_seed": 2026427192
+  },
+  {
+    "region": 18,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1213529115,
+    "noise_seed": 896608101
+  },
+  {
+    "region": 18,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 75954649,
+    "noise_seed": 918894295
+  },
+  {
+    "region": 18,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 47176637,
+    "noise_seed": 2114062877
+  },
+  {
+    "region": 18,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 971334706,
+    "noise_seed": 1243864251
+  },
+  {
+    "region": 18,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 237614547,
+    "noise_seed": 1550503781
+  },
+  {
+    "region": 18,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1642808334,
+    "noise_seed": 382970295
+  },
+  {
+    "region": 18,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1065333284,
+    "noise_seed": 1804951493
+  },
+  {
+    "region": 18,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1970160649,
+    "noise_seed": 1297384006
+  },
+  {
+    "region": 18,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 944498637,
+    "noise_seed": 705663900
+  },
+  {
+    "region": 18,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 990820698,
+    "noise_seed": 2136136961
+  },
+  {
+    "region": 18,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1837857961,
+    "noise_seed": 230932598
+  },
+  {
+    "region": 18,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1956673741,
+    "noise_seed": 1514864767
+  },
+  {
+    "region": 18,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 541757880,
+    "noise_seed": 1434651682
+  },
+  {
+    "region": 18,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 592675279,
+    "noise_seed": 1565517407
+  },
+  {
+    "region": 18,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1129215139,
+    "noise_seed": 1035648439
+  },
+  {
+    "region": 18,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1773432621,
+    "noise_seed": 509650189
+  },
+  {
+    "region": 18,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1567323228,
+    "noise_seed": 1325590638
+  },
+  {
+    "region": 18,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 941566006,
+    "noise_seed": 699108838
+  },
+  {
+    "region": 18,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 566276588,
+    "noise_seed": 2005330288
+  },
+  {
+    "region": 18,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 270537643,
+    "noise_seed": 270364479
+  },
+  {
+    "region": 18,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 636747735,
+    "noise_seed": 363730283
+  },
+  {
+    "region": 18,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 570262182,
+    "noise_seed": 4347786
+  },
+  {
+    "region": 18,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 37132940,
+    "noise_seed": 1979186035
+  },
+  {
+    "region": 18,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1261374167,
+    "noise_seed": 1326997879
+  },
+  {
+    "region": 18,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1151859512,
+    "noise_seed": 303883773
+  },
+  {
+    "region": 19,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1188413230,
+    "noise_seed": 1176063043
+  },
+  {
+    "region": 19,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 924263806,
+    "noise_seed": 2039738042
+  },
+  {
+    "region": 19,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1930325190,
+    "noise_seed": 1146231555
+  },
+  {
+    "region": 19,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 451588977,
+    "noise_seed": 411734322
+  },
+  {
+    "region": 19,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2138952371,
+    "noise_seed": 407770744
+  },
+  {
+    "region": 19,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 452446590,
+    "noise_seed": 1954868182
+  },
+  {
+    "region": 19,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1919605547,
+    "noise_seed": 1728448807
+  },
+  {
+    "region": 19,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1732963171,
+    "noise_seed": 1016713398
+  },
+  {
+    "region": 19,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1313694197,
+    "noise_seed": 1767363146
+  },
+  {
+    "region": 19,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 715265553,
+    "noise_seed": 41845833
+  },
+  {
+    "region": 19,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 702933558,
+    "noise_seed": 1761474156
+  },
+  {
+    "region": 19,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 642852358,
+    "noise_seed": 1968783263
+  },
+  {
+    "region": 19,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1386387642,
+    "noise_seed": 320861223
+  },
+  {
+    "region": 19,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2099050861,
+    "noise_seed": 878666723
+  },
+  {
+    "region": 19,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2002360849,
+    "noise_seed": 415789460
+  },
+  {
+    "region": 19,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 556276004,
+    "noise_seed": 1162030650
+  },
+  {
+    "region": 19,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1483100387,
+    "noise_seed": 1674658755
+  },
+  {
+    "region": 19,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 518594562,
+    "noise_seed": 1614463563
+  },
+  {
+    "region": 19,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1415733200,
+    "noise_seed": 1697058143
+  },
+  {
+    "region": 19,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 368635660,
+    "noise_seed": 875466309
+  },
+  {
+    "region": 19,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1493013686,
+    "noise_seed": 1791078939
+  },
+  {
+    "region": 19,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 403295124,
+    "noise_seed": 705426425
+  },
+  {
+    "region": 19,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1136793901,
+    "noise_seed": 1826966283
+  },
+  {
+    "region": 19,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1844138852,
+    "noise_seed": 676415035
+  },
+  {
+    "region": 19,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2047327898,
+    "noise_seed": 2044284676
+  },
+  {
+    "region": 20,
+    "draw": 1,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1222022029,
+    "noise_seed": 1599265698
+  },
+  {
+    "region": 20,
+    "draw": 1,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1679908919,
+    "noise_seed": 2109999832
+  },
+  {
+    "region": 20,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 926988010,
+    "noise_seed": 909637670
+  },
+  {
+    "region": 20,
+    "draw": 1,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 24792109,
+    "noise_seed": 592312170
+  },
+  {
+    "region": 20,
+    "draw": 1,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1307246277,
+    "noise_seed": 1347755830
+  },
+  {
+    "region": 20,
+    "draw": 2,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1605481805,
+    "noise_seed": 140084377
+  },
+  {
+    "region": 20,
+    "draw": 2,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 2033559546,
+    "noise_seed": 1228119289
+  },
+  {
+    "region": 20,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1638020356,
+    "noise_seed": 1315850195
+  },
+  {
+    "region": 20,
+    "draw": 2,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1670142183,
+    "noise_seed": 1465184025
+  },
+  {
+    "region": 20,
+    "draw": 2,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1683209968,
+    "noise_seed": 386724315
+  },
+  {
+    "region": 20,
+    "draw": 3,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 216239521,
+    "noise_seed": 1628894427
+  },
+  {
+    "region": 20,
+    "draw": 3,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1896527711,
+    "noise_seed": 42733683
+  },
+  {
+    "region": 20,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 289407827,
+    "noise_seed": 479823375
+  },
+  {
+    "region": 20,
+    "draw": 3,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 106336554,
+    "noise_seed": 821987905
+  },
+  {
+    "region": 20,
+    "draw": 3,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1046489052,
+    "noise_seed": 464987202
+  },
+  {
+    "region": 20,
+    "draw": 4,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 2120612404,
+    "noise_seed": 1771140597
+  },
+  {
+    "region": 20,
+    "draw": 4,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 706942614,
+    "noise_seed": 1769978022
+  },
+  {
+    "region": 20,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 1894419978,
+    "noise_seed": 961180342
+  },
+  {
+    "region": 20,
+    "draw": 4,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 828149507,
+    "noise_seed": 1813666684
+  },
+  {
+    "region": 20,
+    "draw": 4,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 861458851,
+    "noise_seed": 1948309703
+  },
+  {
+    "region": 20,
+    "draw": 5,
+    "design": "low",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 418371235,
+    "noise_seed": 667579636
+  },
+  {
+    "region": 20,
+    "draw": 5,
+    "design": "low",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1061997087,
+    "noise_seed": 1845346646
+  },
+  {
+    "region": 20,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 2,
+    "h2": 0.005,
+    "architecture_seed": 377004289,
+    "noise_seed": 1330493536
+  },
+  {
+    "region": 20,
+    "draw": 5,
+    "design": "correlated",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 1144410367,
+    "noise_seed": 42258174
+  },
+  {
+    "region": 20,
+    "draw": 5,
+    "design": "unrestricted",
+    "L_true": 3,
+    "h2": 0.005,
+    "architecture_seed": 955602862,
+    "noise_seed": 2068848939
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "files": {
+    "README.md": "1da5546dfc1575940b7b500da5167a0d5844367fa614ad2f500a9d2dfe3f9cbf",
+    "activate.sh": "2dd97a9efa27543f37de6e5f82996e701cf7f7fd4979ddce6322d94cab67a22b",
+    "addon.py": "5e9580e9dc13830955270b7d7df9e5ad4330a611296953da0f55c501bc7fc501",
+    "config.json": "b7afcdeadbaf025428725abc7041aa02c7475e4c5220e7e2b7e6bec849a7fb22",
+    "fit_finimom.R": "591960382775e7c2e8b2ebf40f4ac43d71a3489cc75695be51c1f209ef02bcd8",
+    "job.sh": "1f5c6a415ef433e9be555c3b4acdeb87ce1d9a1ed0896694689cc524527784a4",
+    "packages/finimom_0.3.1_55e31b0.tar.gz": "970c65d2bb6e7b31b1edfd8df9752a89f2d51f5652448f6a70333a68b1c38185",
+    "packages/provenance.json": "4ee87fd59c1cb47e3b7ee6126f68725be8847c0e6d7c09a70807b990a870e9b9",
+    "packages/roptim_0.1.7.tar.gz": "3dc9d3a7066ec6c263daf5d92488e46b2b0e62671c94a66d54059957d79bba35",
+    "run_locus.py": "ced2b3e6056a5c046816fbc4bc67796dc9059d5e5b8af459a817a92ded461201",
+    "setup.R": "558f2188806b706479da817d9f8c96711fcd42549174a74c3cd1d55eb7b3fe31",
+    "submit.py": "72d99d642f84fb136f549c2b2eb95018bab9d4d99cc2b77855ecc71c68f9951a",
+    "summarize.py": "df3e7d3b5f0a0817c4781f688b99a662d50b2c455e68fe2169268085456f2696",
+    "tests/test_core.py": "2a889dcfa89c5001ffebe468666fc6b357796d4860e30010c4cc43a270af354a",
+    "tests/test_job_directory.py": "2143ef0b6e8cce4a6e372bd355aff35de7a37e0764b9f8b431743d477b7324bb",
+    "tests/test_native.R": "21f13fafb05618444367bfc579b06893685f17a1597b85a73c20fd00a7429e7c",
+    "tests/test_submission.py": "2a5f40f423b14ecec96e23f7ea5d2502c3c692a0316643a073516412f165c654",
+    "verify.py": "b4561df89012ea00f1e69b0ee712a24e8a405288444ed9fb396e9987168eae2b",
+    "worker.R": "db4610dd6c8f51650153a78d5a0e94ea6baf69b95125036813a7e58d1d8e675f"
+  }
+}

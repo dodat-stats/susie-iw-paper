@@ -1,0 +1,18 @@
+{
+  "replications": 10,
+  "reference_sizes": [
+    5000,
+    1500,
+    500
+  ],
+  "master_seed": 20261106,
+  "loci": [
+    "HLA_LDL"
+  ],
+  "reference_ld": "raw",
+  "call_rate_min": 0.98,
+  "minimum_variants": 11,
+  "maximum_variants": 15000,
+  "fit_run_id": "ldl_hla64_refrep10_tol1e4_v1",
+  "output_run_suffix": "_hla64_refrep10_tol1e4_v1"
+}

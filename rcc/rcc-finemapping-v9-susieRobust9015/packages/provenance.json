@@ -1,0 +1,33 @@
+{
+  "RSparsePro_LD": {
+    "repository": "https://github.com/zhwm/RSparsePro_LD",
+    "commit": "5990896d58053a78d4260f011aa83949ae770c0a",
+    "files": {
+      "LICENSE": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661",
+      "rsparsepro_ld.py": "6480474383858f1033f788cac2e82adf288d4261456bf14df1fd5e30389e5ea8",
+      "README.md": "a503f65ee37fae25194caf4102f4564576ed209460f1e5a8e8c86f96fdb9a1bb"
+    }
+  },
+  "susieRobust_commit": "70136c0c21485c105a350f27711be67df6d075d6",
+  "archives": {
+    "susieR_0.16.6.tar.gz": "ab5bf4bca0b827e144d4988cd635e7b571f7bfc53d5c0c5554e346d950948421",
+    "susieRobust_0.0.0.9015.tar.gz": "debaf75710c4509956007bf161f3161832ef3256292fe7d0125fe575e52f7b34"
+  },
+  "susieR": {
+    "version": "0.16.6",
+    "repository": "https://github.com/stephenslab/susieR",
+    "commit": "97feba561dda5402fb9d70fabc715cb49030101f",
+    "source_archive_sha256": "ab5bf4bca0b827e144d4988cd635e7b571f7bfc53d5c0c5554e346d950948421",
+    "build_command": "R CMD build --no-build-vignettes --no-manual --no-resave-data <clean git archive>"
+  },
+  "compiler_compatibility": "Source archives unchanged. During susieR installation only: PKG_CPPFLAGS += -include math.h, to load the GCC C++ math.h wrapper (including its using std::beta declaration) before the Rmath beta macro. Preloading cmath alone was insufficient on RCC. For GCC <9 dependency linking: PKG_LIBS += -lstdc++fs.",
+  "susieRobust": {
+    "version": "0.0.0.9015",
+    "repository": "https://github.com/stephenslab/susieRobust",
+    "commit": "70136c0c21485c105a350f27711be67df6d075d6",
+    "source_archive_sha256": "debaf75710c4509956007bf161f3161832ef3256292fe7d0125fe575e52f7b34",
+    "build_command": "R CMD build --no-build-vignettes --no-manual --no-resave-data <clean git archive>",
+    "verified_remote_branch": "main",
+    "verified_on": "2026-11-11"
+  }
+}

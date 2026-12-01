@@ -1,0 +1,16 @@
+{
+  "finimom": {
+    "version": "0.3.1",
+    "source": "https://github.com/vkarhune/finimom",
+    "commit": "55e31b05fde29e43dcb930de4d4217698d2949dc",
+    "archive": "finimom_0.3.1_55e31b0.tar.gz",
+    "source_modifications": false,
+    "sha256": "970c65d2bb6e7b31b1edfd8df9752a89f2d51f5652448f6a70333a68b1c38185"
+  },
+  "roptim": {
+    "version": "0.1.7",
+    "source": "https://cran.r-project.org/package=roptim",
+    "archive": "roptim_0.1.7.tar.gz",
+    "sha256": "3dc9d3a7066ec6c263daf5d92488e46b2b0e62671c94a66d54059957d79bba35"
+  }
+}

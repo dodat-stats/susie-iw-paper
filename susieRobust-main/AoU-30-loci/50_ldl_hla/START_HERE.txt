@@ -1,0 +1,20 @@
+HLA ONLY — requires a 64-GB-class Hail/Spark app, not the old 16-GB app.
+
+cd ~/workspace
+unzip ldl_hla64.zip
+cd ldl_hla64
+bash start_overnight.sh --source-many ../ldl_many_loci10
+
+Status: python3 run_overnight.py status
+Log: tail -n 40 overnight.log
+Resume: repeat the start command.
+Keep the app running. HLA may take longer than overnight.
+
+Success: Overall: complete; 93 converged fits, 30 original nested draws verified,
+30 RSparsePro reference LD hashes verified, HLA baseline export complete.
+
+Download after checking status/size:
+ldl_hla64_summary.zip
+ldl_hla64_plot_data.zip
+
+The original 19-locus results are untouched. Read README.md for details.

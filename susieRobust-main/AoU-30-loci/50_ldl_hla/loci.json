@@ -1,0 +1,14 @@
+[
+  {
+    "id": "HLA_LDL",
+    "trait": "ldl",
+    "chrom": "chr6",
+    "anchor": 32553923,
+    "reported_rsid": "rs35646996",
+    "paper_gene": "HLA",
+    "paper_p_value": "1.0e-9",
+    "reference": "AoU2024_EDT3",
+    "reference_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10937371/table/Tab3/",
+    "note": "Local SNP-based window in the MHC; no HLA allele imputation or whole-MHC claim."
+  }
+]

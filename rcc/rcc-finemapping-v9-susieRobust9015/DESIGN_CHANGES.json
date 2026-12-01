@@ -1,0 +1,73 @@
+{
+  "version": "v9",
+  "baseline": "v8-susieRobust9015",
+  "new_filtering": "Study MAF>=1% defines the causal universe; reference-specific zero-variance SNPs are removed only from that panel. Preserve full truth and v after filtering.",
+  "reference_sizes": [
+    5000,
+    2500,
+    1000,
+    500,
+    250
+  ],
+  "divergence_times": [
+    1,
+    100,
+    150,
+    200,
+    250
+  ],
+  "RSS_lambdas": [
+    0,
+    0.001,
+    "null-MLE estimate"
+  ],
+  "rss_max_iter": 100,
+  "iw_max_iter": 200,
+  "tol": 0.0001,
+  "methods": [
+    "RSS",
+    "RSS_weak",
+    "RSS_shrinkage",
+    "IW",
+    "IW100",
+    "RSparsePro"
+  ],
+  "total_fits": 129600,
+  "optional_masked_RSS_included": false,
+  "software_pins": {
+    "susieR_version": "0.16.6",
+    "susieR_commit": "97feba561dda5402fb9d70fabc715cb49030101f",
+    "susieRobust_commit": "70136c0c21485c105a350f27711be67df6d075d6",
+    "L_max": 10,
+    "coverage": 0.95,
+    "min_abs_corr": 0.5,
+    "reference_rss_ridge": 0,
+    "rss_max_iter": 100,
+    "rss_tol": 0.0001,
+    "iw_max_iter": 200,
+    "iw_tol": 0.0001,
+    "eta0_initializations": [
+      100,
+      1000,
+      5000,
+      10000
+    ],
+    "iw100_eta0_init": 100,
+    "scaled_prior_variance": 0.2,
+    "lambda_min": 1e-05,
+    "lambda_max": 0.2,
+    "eta0_bounds": [
+      1,
+      100000000.0
+    ],
+    "ser_fallback": true,
+    "partition_ser": false,
+    "iw_optimizer_starts": 3,
+    "max_estimated_fit_memory_gib": 32,
+    "susieRobust_version": "0.0.0.9015",
+    "baseline_rss_matrix": "Use supplied R0 directly (study R for in-sample fits); no added ridge.",
+    "iw_max_iter_scope": "Per eta0 initialization; applies to both IW and IW100.",
+    "rss_fixed_lambda": 0.001
+  },
+  "storage": "No persistent LD/eigen/genotypes/trees; compact per-task archives."
+}

@@ -1,0 +1,230 @@
+{
+  "run_id": "v9_studySNPs_regionalPVE_r10perlength_1_15_2Mb_d5_L1235_h001_005_01_susieRobust9015",
+  "seed": 20261103,
+  "experiments": [
+    "reference_size",
+    "divergence"
+  ],
+  "simulation": {
+    "n_regions": 30,
+    "n_draws": 5,
+    "n_loci_per_length": 10,
+    "sequence_lengths": [
+      1000000,
+      1500000,
+      2000000
+    ],
+    "L_true": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "h2": [
+      0.001,
+      0.005,
+      0.01
+    ],
+    "n_gwas": 200000,
+    "n_reference": 5000,
+    "n_individuals": 205000,
+    "reference_sizes": [
+      5000,
+      2500,
+      1000,
+      500,
+      250
+    ],
+    "divergence_times": [
+      1,
+      100,
+      150,
+      200,
+      250
+    ],
+    "demographic_model": "OutOfAfrica_2T12",
+    "population": "EUR",
+    "branch_design": "shared_growth",
+    "dtwf_generations": 100,
+    "recombination_rate": 1e-08,
+    "mutation_rate": 2.36e-08,
+    "maf_min": 0.01,
+    "min_variants": 20,
+    "individual_block_size": 2000,
+    "retain_tree_sequence": false,
+    "variant_selection": "study_MAF_then_panel_specific_nonzero_genotype_variance",
+    "effect_distribution": "iid_standard_normal_then_exact_h2_scaling",
+    "causal_configuration": "independent_per_locus_L_h2_and_draw",
+    "independent_h2_draws": true,
+    "include_matched_reference": false,
+    "causal_sampling_universe": "all_study_eligible_SNPs_before_reference_filtering",
+    "reference_MAF_threshold": null,
+    "resample_after_reference_filtering": false,
+    "rescale_effects_after_reference_filtering": false
+  },
+  "methods": [
+    "RSS",
+    "RSS_weak",
+    "RSS_shrinkage",
+    "IW",
+    "IW100",
+    "RSparsePro"
+  ],
+  "fitting": {
+    "susieR_version": "0.16.6",
+    "susieR_commit": "97feba561dda5402fb9d70fabc715cb49030101f",
+    "susieRobust_commit": "70136c0c21485c105a350f27711be67df6d075d6",
+    "L_max": 10,
+    "coverage": 0.95,
+    "min_abs_corr": 0.5,
+    "reference_rss_ridge": 0,
+    "rss_max_iter": 100,
+    "rss_tol": 0.0001,
+    "iw_max_iter": 200,
+    "iw_tol": 0.0001,
+    "eta0_initializations": [
+      100,
+      1000,
+      5000,
+      10000
+    ],
+    "iw100_eta0_init": 100,
+    "scaled_prior_variance": 0.2,
+    "lambda_min": 1e-05,
+    "lambda_max": 0.2,
+    "eta0_bounds": [
+      1,
+      100000000.0
+    ],
+    "ser_fallback": true,
+    "partition_ser": false,
+    "iw_optimizer_starts": 3,
+    "max_estimated_fit_memory_gib": 32,
+    "susieRobust_version": "0.0.0.9015",
+    "baseline_rss_matrix": "Use supplied R0 directly (study R for in-sample fits); no added ridge.",
+    "iw_max_iter_scope": "Per eta0 initialization; applies to both IW and IW100.",
+    "rss_fixed_lambda": 0.001
+  },
+  "rsparsepro": {
+    "K": 10,
+    "maxite": 100,
+    "eps": 1e-05,
+    "ubound": 100000,
+    "cthres": 0.95,
+    "minldthres": 0.7,
+    "maxldthres": 0.2,
+    "eincre": 1.5,
+    "varemax": 100.0,
+    "varemin": 0.001
+  },
+  "execution": {
+    "account": "pi-mstephens",
+    "partition": "caslake",
+    "locus": {
+      "cpus": 1,
+      "mem": "48G",
+      "time": "24:00:00",
+      "concurrency": 32
+    },
+    "report": {
+      "cpus": 1,
+      "mem": "12G",
+      "time": "04:00:00",
+      "concurrency": 1
+    }
+  },
+  "reporting": {
+    "score_valid_nonconverged": true,
+    "rsparsepro_sets": "native_no_extra_purity_filter",
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 20261106,
+    "coverage_aggregation": "pooled_credible_sets",
+    "power_aggregation": "pooled_distinct_causal_snps",
+    "primary_cohort": "complete_method_and_LD_trajectories",
+    "fallback_L_true": [
+      2,
+      3,
+      5
+    ],
+    "power_denominator": "all original causal SNPs, including those unavailable in the reference panel",
+    "variant_indexing": "persistent study-universe variant IDs with explicit panel-to-study maps"
+  },
+  "storage": {
+    "format": "append_pack_v1",
+    "checkpoint": "each_completed_method",
+    "ld_retention": "node_local_only",
+    "audit_region_ids": []
+  },
+  "design_version": "v9",
+  "rss_lambda_proposal": {
+    "status": "confirmed",
+    "label": "RSS with learned LD shrinkage",
+    "lambda_estimator": "susieR::estimate_s_rss(method=\"null-mle\")",
+    "estimator_model": "z_A ~ N(0, C_lambda), C_lambda=(1-lambda)*R0_A+lambda*I",
+    "estimator_z": "sqrt(N)*v_A, already on Gaussian score scale; omit n to avoid Wald/PVE adjustment",
+    "estimator_bounds": [
+      0,
+      1
+    ],
+    "matrix": "C=(1-lambda_hat)*R0_A+lambda_hat*I",
+    "fit": "existing susie_ss wrapper using XtX=N*C, Xty=N*v_A, yty=N, n=N, fixed residual_variance=1, standardize=FALSE",
+    "mean_and_covariance": "z ~ N(C*theta,C), theta=sqrt(N)*b",
+    "lambda_used_rule": "lambda_used = lambda_hat for both reference and in-sample LD; no additional floor or ridge",
+    "record": [
+      "lambda_hat",
+      "lambda_used",
+      "lambda_estimation_seconds",
+      "fitting_seconds",
+      "total_seconds",
+      "converged",
+      "iterations"
+    ],
+    "L_max": 10,
+    "max_iter": 100,
+    "tol": 0.0001,
+    "estimate_residual_variance": false,
+    "estimate_prior_method": "optim",
+    "coverage": 0.95,
+    "min_abs_corr": 0.5,
+    "purity_matrix": "unregularized supplied R0_A; exact all-pair calculation",
+    "notes": [
+      "This estimator is a supplied null-model consistency estimator; ordinary susie_rss/susie_ss do not invoke it automatically.",
+      "Do not use the native susie_rss_lambda likelihood or lambda=\"estimate\".",
+      "Estimate separately for each association dataset and supplied LD panel, including in-sample LD.",
+      "This is not joint optimization of lambda with fine-mapping effects."
+    ]
+  },
+  "diagnostics": {
+    "include_masked_RSS_in_main_method_comparison": false,
+    "force_missing_causal_cases": false,
+    "record_SNP_and_causal_availability": true,
+    "record_power_among_available_causals": true,
+    "frobenius_uses_matched_submatrices": true,
+    "panel_filtered_in_sample_RSS": false
+  },
+  "rss_variants": {
+    "RSS": {
+      "label": "SuSiE-RSS",
+      "lambda": 0,
+      "matrix": "R0_A directly"
+    },
+    "RSS_weak": {
+      "label": "SuSiE-RSS (lambda=0.001)",
+      "lambda": 0.001,
+      "matrix": "0.999*R0_A + 0.001*I"
+    },
+    "RSS_shrinkage": {
+      "label": "SuSiE-RSS (estimated lambda)",
+      "lambda": "estimate_s_rss(method=\"null-mle\")",
+      "matrix": "(1-lambda_hat)*R0_A + lambda_hat*I; no additional floor"
+    },
+    "common": {
+      "apply_to": "Every reference panel and in-sample LD; substitute study R for R0 in in-sample fits",
+      "fit": "susie_ss with the same RSS settings for all three variants",
+      "max_iter": 100,
+      "tol": 0.0001,
+      "purity_matrix": "Original supplied LD before shrinkage; exact all-pair minimum absolute correlation",
+      "record": "Record method identifier and lambda_used for every fit"
+    }
+  }
+}

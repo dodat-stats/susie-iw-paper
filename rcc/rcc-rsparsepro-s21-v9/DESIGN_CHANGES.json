@@ -1,0 +1,17 @@
+{
+  "revision": "2026-11-23 Gaussian effects in both SI experiments",
+  "base": "rcc-rsparsepro-s21-v9 (equal-effect Experiment 1)",
+  "experiment_1_change": "iid standard-normal relative effects after the same causal sampler, followed by identical exact regional PVE scaling",
+  "experiment_2_change": "none",
+  "unchanged": [
+    "locus seeds/demography/filtering",
+    "causal sampling and association-noise seeds",
+    "method sources and fitting settings",
+    "five architecture settings and 4000-fit design",
+    "evaluation and checkpoint policy"
+  ],
+  "run_id": "s21_v9_gaussian_r20_1Mb_d5_h005",
+  "fits": 4000,
+  "datasets": 500,
+  "historical_bundle_sha256": "4f5823e0c1f121447354ac316bd1c5691e80bd3433fb76fa529df75dd91d69f5"
+}
